@@ -28,8 +28,8 @@
 		"fastify-plugin": "^6.0.1"
 	},
 	"devDependencies": {
-		"@apollo/server": "^5.5.1",
-		"@biomejs/biome": "^2.6.6",
+		"@apollo/server": "^5.5.2",
+		"@biomejs/biome": "^2.6.8",
 		"@changesets/cli": "^3.0.3",
 		"@types/node": "^26.6.6",
 		"@vitest/coverage-v8": "5.1.0",
